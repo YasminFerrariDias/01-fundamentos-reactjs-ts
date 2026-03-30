@@ -1,0 +1,12 @@
+import styles from "../components/Header.module.css";
+import igniteLogo from '../assets/ignite-logo.svg'
+
+console.log()
+
+export function Header() {
+  return (
+    <header className={styles.header}>
+      <img src={igniteLogo} alt="Ignite Logotipo" />
+    </header>
+  );
+}
