@@ -18,10 +18,8 @@ npm run dev
 
 ## Deploy
 
-[React Fundamentals with TypeScript](https://react-fundamentals-with-typescript.vercel.app/)
+[Dev Feed](https://react-fundamentals-with-typescript.vercel.app/)
 
 ## Sobre
 
 Projeto desenvolvido para praticar os fundamentos do React com TypeScript, evoluindo dos estudos em JavaScript para um ambiente com tipagem estática.
-
-> Desenvolvido por **Yasmin Ferrari Dias** 🚀
