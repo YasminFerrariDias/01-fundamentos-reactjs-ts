@@ -9,17 +9,6 @@ Aplicação desenvolvida com React, TypeScript e Vite durante estudos independen
 - [Vite](https://vitejs.dev/) — bundler e servidor de desenvolvimento
 - [CSS3](https://developer.mozilla.org/pt-BR/docs/Web/CSS) — estilização
 
-## Como Executar
-
-```bash
-npm install
-npm run dev
-```
-
 ## Deploy
 
-[Dev Feed](https://react-fundamentals-with-typescript.vercel.app/)
-
-## Sobre
-
-Projeto desenvolvido para praticar os fundamentos do React com TypeScript, evoluindo dos estudos em JavaScript para um ambiente com tipagem estática.
+[Acessar o site](https://react-fundamentals-with-typescript.vercel.app/)
